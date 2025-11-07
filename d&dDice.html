@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <div id="str"></div>
+    <div id="dex"></div>
+    <div id="con"></div>
+    <div id="int"></div>
+    <div id="wis"></div>
+    <div id="cha"></div>
+
+
+
+</head>
+
+<body>
+    <script>
+         function rolldice(){
+        let dice = Math.floor( Math.random() *6 + 1);
+        return dice;
+    }
+    function rollstat(){
+    let d1 = rolldice();
+    let d2 = rolldice();
+    let d3 = rolldice();
+    let d4 = rolldice();
+    
+    let rollpts = d1+d2+d3+d4 
+    let lowest = Math.min(d1, d2, d3 ,d4);
+    return rollpts;
+   
+}
+let strEL = document.getElementById("str");
+strEL.textContent = "str: " + rollstat();
+
+let dexE1 = document.getElementById("dex");
+dexE1.textContent = "dex:" + rollstat();
+
+let conE1 = document.getElementById("con");
+conE1.textContent = "con:" + rollstat();
+
+let intE1 = document.getElementById("int");
+intE1.textContent = "int:" + rollstat();
+
+let wisE1 = document.getElementById("wis");
+wisE1.textContent = "wis:" + rollstat();
+
+let chaE1 = document.getElementById("cha");
+chaE1.textContent = "cha:" + rollstat();
+
+    </script>
+</body>
+</html>
